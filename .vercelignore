@@ -1,0 +1,6 @@
+# The site is the pre-built static dashboard in output/.
+# Keep the Python pipeline out of the upload so Vercel doesn't try to
+# deploy it as a serverless Python app.
+src/
+requirements.txt
+.env.example
